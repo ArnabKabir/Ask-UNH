@@ -1,0 +1,7 @@
+Model,Prompt,Correct,Correct refusal,Incomplete,Unsupported,False refusal,Unreviewed
+Qwen2.5,Basic,15,0,2,13,0,0
+Qwen2.5,Strict,7,4,8,1,10,0
+SmolLM2,Basic,11,0,3,16,0,0
+SmolLM2,Strict,2,3,1,9,15,0
+TinyLlama,Basic,9,1,1,19,0,0
+TinyLlama,Strict,1,0,7,22,0,0

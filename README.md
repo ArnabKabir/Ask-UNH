@@ -12,10 +12,10 @@ Choose Compare all three or a single model. Choose Basic or Strict and ask a que
 
 ## Google Colab
 
-1. Open [Google Colab](https://colab.research.google.com/). Choose File → Upload notebook and select Ask_UNH.ipynb. The notebook contains its own data.
-2. Connect to a CPU runtime. Click each play button in order through section 3. Wait for each step to finish. If Colab asks for a restart after installation, restart and continue with section 2.
-3. Enter a short question and click Ask. The two passages below the answer are what the model saw. Compare the wording with the original source.
-4. Stop here for normal use. Sections 4 and 5 run all 180 comparisons and export the files. Start these in advance of a presentation. Colab session storage is temporary.
+1. Open [Google Colab](https://colab.research.google.com/), choose File → Upload notebook and select Ask_UNH.ipynb. Start with a fresh CPU session.
+2. Run sections 1–3 to explore the archived 180 responses. The six-panel comparison and review counts are also embedded in the notebook. Download ZIP exports the current review and figures.
+3. Run section 4 for the live app. Choose All three, Basic and Q02, then press Ask UNH. Switch to Both to see six answers. The Windows app remains available separately.
+4. Section 5 defaults to Skip. Select Pilot for 12 new responses or Full for 180 and rerun that cell. Only identical answers with matching IDs, prompts, models and retrieved documents inherit grades. Review changed outputs, save grades and recalculate. Empty metrics indicate missing reviews or no eligible questions. Download the ZIP before closing Colab.
 
 ## Alternative setup
 

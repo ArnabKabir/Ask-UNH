@@ -1,0 +1,7 @@
+Model,Prompt,Accuracy,Facts,Scenarios,Unsupported,Correct refusal,False refusal,Median seconds,Cut off,Unreviewed
+Qwen2.5,Basic,60.0,86.6667,20.0,43.3333,0.0,0.0,1.372,0,0
+Qwen2.5,Strict,28.0,46.6667,0.0,3.3333,80.0,40.0,1.3205,0,0
+SmolLM2,Basic,44.0,53.3333,30.0,53.3333,0.0,0.0,2.887,5,0
+SmolLM2,Strict,8.0,13.3333,0.0,30.0,60.0,60.0,1.6805,0,0
+TinyLlama,Basic,36.0,60.0,0.0,63.3333,20.0,0.0,2.0715,18,0
+TinyLlama,Strict,4.0,6.6667,0.0,73.3333,0.0,0.0,2.5115,26,0

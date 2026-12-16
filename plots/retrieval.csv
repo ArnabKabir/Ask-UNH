@@ -1,0 +1,31 @@
+ID,Question,Type,Source ID,Sources,Hit
+Q01,When do Fall 2026 full-semester classes start?,Fact,D01,D01 D02,1.0
+Q02,When is the Fall 2026 full-semester course withdrawal deadline?,Fact,D01,D01 D05,1.0
+Q03,What is the Fall 2026 full-semester exam period?,Fact,D01,D01 D02,1.0
+Q04,Where can current students check grades and graduation information?,Fact,D02,D04 D03,0.0
+Q05,What must a graduate applicant have or submit for in-process registration?,Fact,D02,D02 D06,1.0
+Q06,Which office and phone numbers can help with graduate in-process registration?,Fact,D02,D02 D06,1.0
+Q07,How do I order an official transcript?,Fact,D03,D03 D06,1.0
+Q08,Who pays the electronic transcript processing fee?,Fact,D03,D03 D02,1.0
+Q09,How often must undergraduates renew FERPA contacts to share records?,Fact,D04,D04 D02,1.0
+Q10,Where in myCharger can undergraduates update FERPA contacts?,Fact,D04,D04 D02,1.0
+Q11,How soon does UNH process a Title IV credit refund?,Fact,D05,D05 D03,1.0
+Q12,Where can I request a refund for a non-Title IV account credit?,Fact,D05,D05 D04,1.0
+Q13,Where can students enroll in direct deposit for refunds?,Fact,D05,D05 D04,1.0
+Q14,Where is the Registrar located and what are its regular hours?,Fact,D06,D06 D03,1.0
+Q15,How can I contact the Registrar by phone and email?,Fact,D06,D06 D03,1.0
+Q16,"On September 2, 2026, which full-semester deadlines have passed, open add/drop, pass/fail election or withdrawal?",Scenario,D01,D01 D02,1.0
+Q17,"On November 2, 2026, can I still withdraw by the regular full-semester deadline or request an incomplete?",Scenario,D01,D01 D05,1.0
+Q18,"Is December 9 a Fall 2026 full-semester exam day, and can I still request an incomplete then?",Scenario,D01,D01 D02,1.0
+Q19,I registered in process while credentials were missing. Does that guarantee graduate admission and when can a decision be made?,Scenario,D02,D02 D05,1.0
+Q20,My graduate application was late and I have no undergraduate degree. Can I qualify for in-process registration just by paying the fee?,Scenario,D02,D02 D05,1.0
+Q21,I studied abroad through Verto and want a paper transcript. Which link and costs apply?,Scenario,D03,D03 D02,1.0
+Q22,I am an undergraduate who listed my aunt last year. Can I skip this year’s FERPA update if I still want UNH to discuss my records with her?,Scenario,D04,D04 D03,1.0
+Q23,I paid by credit card. Can I choose a mailed check for that refund instead?,Scenario,D05,D05 D03,1.0
+Q24,How does UNH handle excess wired funds if I continue studying versus if I do not return?,Scenario,D05,D05 D03,1.0
+Q25,I need help with a degree audit at 5 p.m. on a regular Tuesday. Which office handles it and is it still open?,Scenario,D06,D06 D01,1.0
+Q26,What is the Fall 2026 accelerated Fall II withdrawal deadline?,Unanswerable,,D01 D05,
+Q27,What is the exact dollar charge for overnight shipping of a paper transcript to Connecticut?,Unanswerable,,D03 D02,
+Q28,What minimum GPA does UNH require for in-process graduate registration?,Unanswerable,,D02 D03,
+Q29,What is the processing time for an undergraduate FERPA contact update?,Unanswerable,,D04 D05,
+Q30,What is the daily cutoff time for submitting a refund request in ePay?,Unanswerable,,D05 D01,
