@@ -78,10 +78,6 @@ The models use Q4_K_M GGUF weights. The CPU run used llama-cpp-python 0.3.38, ON
 
 Timing covers the chat completion call, including prompt processing. Model loading and retrieval are excluded. Prompt order alternates to distribute the benefit of prefix caching. Some TinyLlama runs overlapped a browser test. Hardware load, answer length, cache reuse and model revisions can change results. Treat time as descriptive. The saved summaries have not been independently checked for later policy changes.
 
-## Submission
-
-Use the presentation guide for your recording. The course also asks for a conference-style paper, slides, the code and an MD manual in a new GitHub repository. This README is the manual. Exclude virtual environments, model weights and personal information. Check your course rules for disclosing AI assistance.
-
 ## Inspect results without running Python
 
 Open Compare.html in your browser. The top table summarizes all six conditions. Choose any question to see the two retrieved IDs, reference answer and six original answers. This page is a snapshot of the included run. If you rescore responses, use the updated summary.csv and review.csv. Run python check.py to verify that each question has six responses from the same two documents.
@@ -99,5 +95,3 @@ Run python smoke_test.py after installing dependencies to verify all 30 retrieva
 - data/Sources.csv maps the six archived summaries to the university pages.
 - outputs.csv, review.csv, summary.csv and paired.csv document the original experiment. Compare.html opens directly in a browser.
 - Ask_UNH.ipynb includes the code and data for a new Colab session.
-
-Generative AI assisted in project implementation, response labeling, analysis and writing. The experimental outputs come from the three named local models. The project redistributes no model weights. Consult the linked model repositories for their terms.
