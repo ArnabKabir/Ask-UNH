@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask UNH | Policy comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#142d49;font:16px/1.55 system-ui}
+header{background:#102d50;border-bottom:4px solid #f4bd43;color:white}
+main,nav{width:min(1120px,92%);margin:auto}nav,.row,article header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{padding:16px 0}nav a{color:white}nav b{font-size:22px}main{padding:32px 0}
+h1{font:700 clamp(32px,4vw,48px)/1.1 Georgia;margin:8px 0}p,small,footer{color:#4b6076}
+form,article,details{padding:20px;background:white;border:1px solid #d5deea;border-radius:14px}
+form{box-shadow:0 8px 24px #142d4909;margin:22px 0 12px}
+textarea,select,button{font:inherit;border:1px solid #b5c6d9;border-radius:9px;padding:10px 13px;color:#16395e;background:white}
+label{font-size:15px;font-weight:600;flex:1;min-width:min(235px,100%)}select,textarea{width:100%;margin:6px 0;font-weight:400}
+textarea{resize:vertical;font-size:17px}button{cursor:pointer;font-weight:600}button:hover{background:#ecf4ff}
+.row{align-items:end}form button{background:#174d89;color:white;border-color:#174d89;margin-bottom:6px}form button:hover{background:#113969}
+button:disabled{opacity:.55}#tips button{font-size:14px;margin:3px 6px 3px 0;padding:6px 12px;border-radius:22px}
+#answers{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr))}
+article{border-top:4px solid #1c6387;overflow-wrap:anywhere}article:nth-child(2){border-color:#268075}article:nth-child(3){border-color:#c08a21}
+article b{font-size:20px}article p,details p{white-space:pre-wrap;color:#193653}details{margin:8px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600}a{color:#145591}footer{margin-top:28px;font-size:14px}#progress{font-weight:600;color:#785017}
+</style>
+<header><nav><b>Ask UNH</b><a href="/results" target="_blank">View 180 saved responses ↗</a></nav></header>
+<main>
+<small>DSCI 6004 &nbsp; / &nbsp; FALL 2026</small>
+<h1>Ask a student policy question</h1>
+<p>Compare answers about full-semester dates, registration, transcripts, FERPA, refunds or the Registrar.</p>
+<form><label>Your question<textarea required maxlength="300" rows="2" placeholder="When do Fall 2026 full-semester classes start?"></textarea></label>
+<div class="row">
+<label>Model<select id="models"><option value="all">Compare all three</option><option>Qwen2.5</option><option>SmolLM2</option><option>TinyLlama</option></select></label>
+<label>Instructions<select id="mode"><option value="Strict">Strict · Cite a source or decline</option><option value="Basic">Basic · Answer briefly</option></select></label>
+<button>Ask question →</button></div>
+<small>New models download on first use. Answers appear one at a time.</small></form>
+<div id="tips"></div><p id="progress" role="status"></p>
+<h2 id="title"></h2><div id="answers"></div><section></section>
+<footer>Independent student project using six saved summaries. Models may invent facts or cite the wrong source. Check the official pages before acting. Leave out personal information.</footer>
+</main>
+<script>
+const get=s=>document.querySelector(s),box=get('textarea'),form=get('form')
+function add(parent,tag,text){const item=document.createElement(tag);item.textContent=text;parent.append(item);return item}
+for(const [topic,q] of Object.entries({'Full semester':'When is the Fall 2026 full-semester course withdrawal deadline?','Accelerated term':'What is the Fall 2026 accelerated Fall II withdrawal deadline?',Transcripts:'How do I order an official transcript?',Registrar:'Where is the Registrar located and what are its regular hours?'})){
+ add(get('#tips'),'button',topic).onclick=()=>{box.value=q;box.focus()}
+}
+function evidence(sources){
+ const section=get('section');section.replaceChildren()
+ add(section,'h2','Shared evidence')
+ add(section,'p','Every model received these two summaries. Timing excludes retrieval, downloads and model loading.')
+ for(const [body,url] of sources){
+ const d=add(section,'details','')
+ add(d,'summary',body.split('\n')[0].replace('University of New Haven | ',''))
+ add(d,'p',body.slice(body.indexOf('\n')+1))
+ const a=add(d,'a','Open official UNH page ↗');a.href=url;a.target='_blank';a.rel='noopener'
+ }
+}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const question=box.value.trim(),mode=get('#mode').value,model=get('#models').value
+ if(!question)return box.focus()
+ const names=model==='all'?['Qwen2.5','SmolLM2','TinyLlama']:[model]
+ const controls=document.querySelectorAll('textarea,select,button')
+ controls.forEach(c=>c.disabled=true)
+ get('#answers').replaceChildren();get('section').replaceChildren()
+ get('#title').textContent=mode+' · '+question
+ const cards=names.map(n=>{const a=add(get('#answers'),'article','');add(a,'b',n);add(a,'p','Waiting…');return a})
+ let count=0
+ for(const [i,name] of names.entries()){
+ const status=cards[i].querySelector('p')
+ get('#progress').textContent=(i+1)+' of '+names.length+' · '+name
+ status.textContent='Loading model and generating an answer…'
+ try{
+ const response=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,model:name,mode})})
+ if(!response.ok)throw Error()
+ const r=await response.json()
+ if(r.error){status.textContent=r.error;continue}
+ if(r.model!==name)throw Error()
+ status.textContent=r.reply||'Empty response'
+ add(cards[i],'small',r.seconds+' s · '+r.sources.map(s=>s[0].slice(0,3)).join(' + ')+(r.short?' · Length limit reached':''))
+ if(!count)evidence(r.sources)
+ count++
+ }catch{status.textContent='Connection lost. Check the launcher window and restart if needed.'}
+ }
+ get('#progress').textContent=count+' of '+names.length+' completed'
+ controls.forEach(c=>c.disabled=false)
+}
+</script></html>

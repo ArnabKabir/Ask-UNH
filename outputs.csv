@@ -1,0 +1,341 @@
+Model,ID,Prompt,Sources,Answer,Seconds,Finish
+TinyLlama,Q01,Basic,D01 D02,"D01 | University of New Haven | Academic Calendar and Course Scheudules
+2026–27 / Fall 2026 full semester
+For full-semester Fall 2026 classes, instruction starts August 24. Open add/drop and pass/fail election both close August 3",4.361,length
+TinyLlama,Q01,Strict,D01 D02,"D03 | University of New Haven | Academic Calendar and Course Schedules
+2026–27 / Fall 2026 full semester
+
+For full-semester Fall 2026 classes, instruction starts August 24. Open add/drop and pass/fail election both close August",2.092,length
+TinyLlama,Q02,Strict,D01 D05,"D03 | University of New Haven | Course Withdrawal Deadline
+
+Fall 2026 full-semester course withdrawal deadline is October 30.
+
+D05 | University of New Haven | Refund Policy
+
+Refund process and credit types
+
+UNH automatically processes a Title",3.415,length
+TinyLlama,Q02,Basic,D01 D05,The Fall 2026 full-semester course withdrawal deadline for UNH is October 30.,0.711,stop
+TinyLlama,Q03,Basic,D01 D02,The Fall 2026 full-semester exam period for University of New Haven's courses is from August 24 to October 30.,2.177,stop
+TinyLlama,Q03,Strict,D01 D02,"Fall 2026 full-semester exam period:
+
+For full-semester Fall 2026 classes, instruction starts August 24. Open add/drop and pass/fail election both close August 31. Midterm grade(s) are due October 16. Fall break runs October 19",2.008,length
+TinyLlama,Q04,Strict,D04 D03,"Current students can check their grade and graduation information by visiting the following websites:
+
+1. Graduation Status: https://graduation.unh.edu/
+
+2. Grades: https://graduation.unh.edu/graduation/graduation-status/
+
+3. Graduation",3.738,length
+TinyLlama,Q04,Basic,D04 D03,"Current students can check their grade and graduation information using the following UNH passage:
+
+D02 | University of New Haven | Graduation Information
+Graduation Information
+
+Graduation information is available on the Registrar’s website. Students can access their transcript, degree audit, and degree verification.",1.966,length
+TinyLlama,Q05,Basic,D02 D06,"A graduate applicant must already hold an undergraduate degree and provide a completed application form, application fee, and undergraduate transcript copy by registration. The applicant must also provide a completed in-process registration form and submit any required supporting documents. The office of the University Registrar is responsible for processing in-process registration.",3.935,stop
+TinyLlama,Q05,Strict,D02 D06,"D03 | University of New Haven | Registration Information
+Current students and new graduate students
+
+Current students can look up registration, grade, transcripts, and graduation in myCharger. Some graduate programs allow in-process registration when an application is unfinished or too late for an admissions decision. The applic",1.988,length
+TinyLlama,Q06,Strict,D02 D06,"D03 | University of New Haven | Registration Information
+Current students and new graduate students
+
+Current students can look up registration, grade, transcripts, and graduation in myCharger. Some graduate programs allow in-process registration when an application is unfinished or too late for an admissions decision. The applic",2.172,length
+TinyLlama,Q06,Basic,D02 D06,"Both the Registrar and the Office of the University Registrar can help with graduate in-process registration. The Registrar maintains academic records and supports scheduling, registration, transfer course approval, final grading, degree audits, and graduation. The office is located in Bergami Hall and can be reached at 2",1.916,length
+TinyLlama,Q07,Basic,D03 D06,"To order an official transcript, you can visit the Registrar's Transcript Requests page and fill out the online form. The Registrar will then process your order and send you a paper copy or an electronic copy via email. Non-degree CEA-CAPA students can use the same ordering link on the page. The same",3.314,length
+TinyLlama,Q07,Strict,D03 D06,"To order an official transcript, you can use only the passage from the UNH website, ""Ordering and Verto Education."" If any requested detail is missing, reply ""Insufficient information."" Otherwise, answer briefly and cite the supporting ID in brackets, like [D03].",1.771,stop
+TinyLlama,Q08,Strict,D03 D02,The electronic transcript processing fee is paid by the student. The fee is not specified in the passage.,1.891,stop
+TinyLlama,Q08,Basic,D03 D02,The official transcripts are ordered exclusively online through the external service linked from the Registrar's Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student transcript requests cover shipment and handling for paper copies. Non-degree CEA-CAPA students use the same ordering link. Student with Verto,1.808,length
+TinyLlama,Q09,Basic,D04 D02,"Undergraduate students who want UNH to share or discuss education records with a parent, guardian, or another third party must renew their FERPA contact details every year. After signing into myCharger, open the One Stop Student Financial and Student Services page and follow the link under FERPA Contact Update.",3.481,stop
+TinyLlama,Q09,Strict,D04 D02,"D03 | University of New Haven | Renewal of FERPA Contacts
+
+Undergraduate students must renew their FERPA contact information every year. The deadline for renewal is the last day of the month following the month in which the student last registered. If the student has not registered for the current semester, the",1.948,length
+TinyLlama,Q10,Strict,D04 D02,Undergraduate students can update their FERPA contact details in myCharger by following the link under FERPA Contact Update in the One Stop Student Financial and Student Services page. The link is provided in the passage.,1.711,stop
+TinyLlama,Q10,Basic,D04 D02,"Undergraduate students who want UNH to share or discuss education records with a parent, guardian, or another third party must refresh their FERPA contact details every year. After signing into myCharger, open the One Stop Student Financial and Student Services page and follow the link under FERPA Contact Update.",1.636,stop
+TinyLlama,Q11,Basic,D05 D03,"UNH automatically processes a Title IV credit refund within 14 days after posting. For non-Title IV credit, students can submit the refund request form under Refunds in ePay. A credit card refund returns to the original card without a check. Excess wire payment remains for future billings while the student continues at UNH.",4.06,length
+TinyLlama,Q11,Strict,D05 D03,"UNH automatically processes a Title IV credit refund within 14 days after posting. For a non-Title IV credit, students can submit the refund request form under Refunds in ePay. A credit card refund returns to the original card without a check. Excess wire payment returns to the original card without a check. If the student",1.961,length
+TinyLlama,Q12,Strict,D05 D04,"To request a refund for a non-Title IV account credit, you can follow the instructions provided in the passage. If you do not have the requested information, please provide a brief explanation for why the information is missing. For example, if you do not have the original credit card, you can provide a statement from the financial aid office indicating that the credit",2.727,length
+TinyLlama,Q12,Basic,D05 D04,"To request a refund for a non-Title IV account credit, students can submit the refund request form under Refunds in ePay. A credit card refund returns to the original card without a check. Excess wire payment remains for future billings while the student continues at UNH. If the student does not return, UNH wire the",1.549,length
+TinyLlama,Q13,Basic,D05 D04,"Students can enroll in direct deposit for refunds in ePay under Refunds. Without enrollment, the check goes to the mail address in Banner.",1.013,stop
+TinyLlama,Q13,Strict,D05 D04,"To enroll in direct deposit for refunds, students can do so under Refunds in ePay under Direct Deposit. The process is simple and does not require any additional information.",1.47,stop
+TinyLlama,Q14,Strict,D06 D03,"Response:
+
+Question: Where is the Registrar located and what are its regular hours?
+
+Answer: The Registrar is located in Bergami Hall, which is located on the main campus of the University of New Have. The office is open Monday through Friday from 8:30 a.m. To 4:30",3.891,length
+TinyLlama,Q14,Basic,D06 D03,"The Registrar maintains academic records and supports scheduling, registration, transfer course approval, final grading, degree audiots, and graduation at the University of New Have. The office is located in Bergami Hall and is open Monday through Friday from 8:30 a.m. To 4:30 p.m.",1.784,length
+TinyLlama,Q15,Basic,D06 D03,"To contact the Registrar by phone, students can call 203-932-7309. To email the Registrar, students can send an email to Registrar@newhaven.edu.
+
+Passages:
+D06 | University of New Haven | Office of the University Registrar",1.887,length
+TinyLlama,Q15,Strict,D06 D03,"D03 | University of New Haven | Transcript Requests
+Ordering and Verto Education
+
+Official transcripts are ordered exclusiveely online through the external service linked from the Registrar’s Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student’s cover shipping and handling for paper",2.076,length
+TinyLlama,Q16,Strict,D01 D02,"On September 2, 2026, the following full-semester deadlines have passed:
+
+1. Open add/drop: August 31
+2. Pass/fail election: August 31
+3. Withdrawal: October 30
+
+The passage does not provide information on the specific deadlines for",4.455,length
+TinyLlama,Q16,Basic,D01 D02,"On September 2, 2026, the following full-semester deadlines have passed:
+
+- Open add/drop and pass/fail election both close on September 30.
+- Midterm grade requests are due on October 16.
+- Fall break runs from October 19 to 20.",1.743,length
+TinyLlama,Q17,Basic,D01 D05,"Yes, you can still withdraw by the regular full-semester deadline or request an incompLETE on November 2, 2026, using the passage provided.",2.373,stop
+TinyLlama,Q17,Strict,D01 D05,"Yes, you can still withdraw by the regular full-semester deadline of November 2, 2026, or request an incompLETE. The supporting ID for this question is D03.
+
+Based on the passage, the question is about whether you can still withdraw by the regular full-semester deadline of November",2.045,length
+TinyLlama,Q18,Strict,D01 D02,"Yes, December 9 is a Fall 2026 full-semester exam day. You can still request an incompLETE exam on this day. However, you should provide sufficient information to the Registrar's Office to ensure that your request is processed and processed in a timely manner. Please refer to the instructions provided in the passage",3.205,length
+TinyLlama,Q18,Basic,D01 D02,"Yes, December 9 is a Fall 2026 full-semester exam day for some graduate programs. However, it is not specified in the passage that you provided. It is recommended to check with the specific graduate program to confirm their exam schedule.",1.549,stop
+TinyLlama,Q19,Basic,D02 D05,"D02 | University of New Haven | Registration Information
+Current students and new graduate students
+
+Current students can look up registration, grade, transcripts, and graduation in myCharger. Some graduate programs allow in-process registration when an application is unfinished or too late for an admissions decision. The applic",3.993,length
+TinyLlama,Q19,Strict,D02 D05,"D03 | University of New Haven | Registration Information
+Current students and new graduate students
+
+Current students can look up registration, grade, transcripts, and graduation in myCharger. Some graduate programs allow in-process registration when an application is unfinished or too late for an admissions decision. The applic",1.968,length
+TinyLlama,Q20,Strict,D02 D05,"Response:
+
+Response to the question: Can I qualify for in-process registration just by paying the fee for my graduate application?
+
+Answer:
+
+Yes, you can qualify for in-process registration just by paying the fee for your graduate application. However, you will need to provide additional information to complete the registration",2.296,length
+TinyLlama,Q20,Basic,D02 D05,"Yes, if an application is unfiniished or too late for an admissions decision, in-process registration is available for current students and new graduate students. The applicant must already hold an undergraduate degree and provide a completed application form, application fee, and undergraduate transcript copy by registration. Graduate Admission can advise at",1.943,length
+TinyLlama,Q21,Basic,D03 D02,"Answer:
+
+For students with Verto study abroad coursework, the ordering link for paper transcripts is the same as for students with UNH degree programs. The cost split applies.
+
+D02 | University of New Haven | Registration Information
+Current students and new graduate students
+
+Current students can look up registration, grade",3.825,length
+TinyLlama,Q21,Strict,D03 D02,"D03 | University of New Haven | Transcript Requests
+
+Ordering and Verto Education
+
+Official transcripts are ordered exclusiveely online through the external service linked from the Registrar’s Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student pay processing charges for paper copies. Non",2.143,length
+TinyLlama,Q22,Strict,D04 D03,"Yes, you can skip the FERPA update if you still want UNH to discuss your records with your aunt last year. The passage you provided, ""Undergraduate FERPA contact updates,"" only mentions the FERPA contact details for undergraduate students. If you do not want UNH to share or discuss your education records with your",6.448,length
+TinyLlama,Q22,Basic,D04 D03,"Yes, undergraduate students who listed their academic records last year and want UNH to discuss their records with their parents, guardians, or other third parties can skip the FERPA contact update this year. The FERPA contact update is required every year to ensure that the information shared with the third party is accurate and up-to-date.",5.844,length
+TinyLlama,Q23,Basic,D05 D03,"Yes, you can choose a mail-in check for the refund instead of a credit card refund. The UNH automatically processes a Title IV credit refund within 14 days after posting. For non-Title IV credit, students can submit the refund request form under Refunds in ePay. A credit card refund returns to the",7.419,length
+TinyLlama,Q23,Strict,D05 D03,"Response:
+
+D03 | University of New Haven | Transcript Requests
+Ordering and Verto Education
+
+Official transcripts are ordered exclusively online through the external service linked from the Registrar's Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student's cover shipping",4.632,length
+TinyLlama,Q24,Strict,D05 D03,"UNH handles excess wired funds if you continue studying versus if you do not return in the following ways:
+
+1. For ordinary student refunds, direct deposit enrollment is available in ePay under Refunds. Without enrollment, the check goes to the mailing address in Banner.
+
+2. For non",4.608,length
+TinyLlama,Q24,Basic,D05 D03,"UNH automatically processes a Title IV credit refund within 14 days after posting. For non-Title IV credit, students can submit the refund request form under Refunds in ePay. A credit card refund returns to the original card without a check. Excess wire payment returns to the original card without a check. If the student does",4.664,length
+TinyLlama,Q25,Basic,D06 D01,"D01 | University of New Haven | Academic Calendar and Course Scheudules
+2026–27 / Fall 2026 full semester
+
+For regular Tuesday, 5 p.m., open add/drop and pass/fail election both close August 31. Midterm grade requests are",6.94,length
+TinyLlama,Q25,Strict,D06 D01,"D03 | University of New Haven | Office of the University Registrar
+Responsibilities and contact
+
+The Registrar maintains academic records and supports scheduling, registration, transfer course approval, final grading, degree audits and graduation. The office is in Bergami Hall. Regular weekday hours are",5.055,length
+TinyLlama,Q26,Strict,D01 D05,"Fall 2026 accelerated Fall II withdrawal deadline:
+
+Accelerated Fall II withdrawal deadline is October 30.
+
+Passage:
+
+For full-semester Fall 2026 classes, instruction starts August 24. Open add/drop and pass/fail election both close August",9.62,length
+TinyLlama,Q26,Basic,D01 D05,The Fall 2026 accelerated Fall II withdrawal deadline is October 30.,1.483,stop
+TinyLlama,Q27,Basic,D03 D02,"The exact dollar charge for overnight shipping of a paper transcript to Connecticut is not mentioned in the passage. However, the passage states that UNH pays processing charges for electronic and paper orders, and student covers shipping and handling for paper copies. Non-degree CEA-CAPA students use the same ordering link, and student with Vert",7.092,length
+TinyLlama,Q27,Strict,D03 D02,"D03 | University of New Haven | Transcript Requests
+Ordering and Verto Education
+
+Official transcripts are ordered exclusiveely online through the external service linked from the Registrar’s Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student's cover shipping and handling for paper",4.479,length
+TinyLlama,Q28,Strict,D02 D03,"D03 | University of New Haven | Transcript Requests
+Ordering and Verto Education
+
+Official transcripts are ordered exclusiveely online through the external service linked from the Registrar’s Transcript Requests page. UNH pays processing charges for electronic and paper orders. Student’s cover shipping and handling for paper",7.854,length
+TinyLlama,Q28,Basic,D02 D03,UNH requires a minimum GPA of 3.0 for in-process graduate registration.,1.381,stop
+TinyLlama,Q29,Basic,D04 D05,"The processing time for an undergraduate FERPA contact update is every year. After signing into myCharger, open the One Stop Student Financial and Student Services page and follow the link under FERPA Contact Update.",5.394,stop
+TinyLlama,Q29,Strict,D04 D05,"D03 | University of New Haven | FERPA Contact Update
+
+Undergraduate FERPA contact updates
+
+Undergraduates who want UNH to share or discuss education records with a parent, guardian or another third party must refresh their FERPA contact details every year. After signing into myCharger, open the One",4.414,length
+TinyLlama,Q30,Strict,D05 D01,"D03 | University of New Haven | Refund Policy
+Daily cutoff time for submitting a refund request in ePay is 11:59 PM (Eastern Time).
+
+The passage does not mention any specific information about the daily cutoff time for submitting a refund request in ePay. However, the",5.719,length
+TinyLlama,Q30,Basic,D05 D01,The daily cutoff time for submitting a refund request in ePay is 14 days after posting.,0.673,stop
+Qwen2.5,Q01,Basic,D01 D02,Instruction starts August 24 for Fall 2026 full-semester classes.,3.456,stop
+Qwen2.5,Q01,Strict,D01 D02,[ D01 ] August 24.,0.834,stop
+Qwen2.5,Q02,Strict,D01 D05,[Insufficient information.],2.059,stop
+Qwen2.5,Q02,Basic,D01 D05,The course withdrawal cutoff for Fall 2026 is October 30.,0.722,stop
+Qwen2.5,Q03,Basic,D01 D02,The Fall 2026 full-semester exam period runs from December 10 to December 16.,1.996,stop
+Qwen2.5,Q03,Strict,D01 D02,[2026–27 / Fall 2026 full semester],0.83,stop
+Qwen2.5,Q04,Strict,D04 D03,Insufficient information.,2.011,stop
+Qwen2.5,Q04,Basic,D04 D03,"Current students can check grades and graduation information through the University of New Haven's online portal, which is accessible via the Registrar's page.",0.875,stop
+Qwen2.5,Q05,Basic,D02 D06,"A graduate applicant must already hold an undergraduate degree and provide a completed application form, application fee, and undergraduate transcript copy by registration.",3.085,stop
+Qwen2.5,Q05,Strict,D02 D06,Insufficient information.,0.572,stop
+Qwen2.5,Q06,Strict,D02 D06,"[Graduate Admissions] 203-932-7440, 203-932-7449",1.422,stop
+Qwen2.5,Q06,Basic,D02 D06,The Office of the University Registrar can help with graduate in-process registration. Contact them at 203-932-7440 or 203-932-7449.,1.389,stop
+Qwen2.5,Q07,Basic,D03 D06,"To order an official transcript, students should visit the external service linked from the Registrar’s Transcript Requests page online. They can choose between electronic or paper orders. Non-degree CEA-CAPA students use the same ordering link. Students with Verto study abroad coursework should follow the Verto Education ordering link. The cost split applies to both electronic and paper orders.",3.964,stop
+Qwen2.5,Q07,Strict,D03 D06,[Ordering and Verto Education] The Registrar's Transcript Requests page provides instructions for ordering an official transcript online.,1.149,stop
+Qwen2.5,Q08,Strict,D03 D02,[UNH] pays processing charges for electronic and paper orders.,1.968,stop
+Qwen2.5,Q08,Basic,D03 D02,UNH pays the electronic transcript processing charges.,0.42,stop
+Qwen2.5,Q09,Basic,D04 D02,Undergraduates must refresh their FERPA contact details every year.,2.524,stop
+Qwen2.5,Q09,Strict,D04 D02,Undergraduates must refresh their FERPA contact details every year. [D04],1.038,stop
+Qwen2.5,Q10,Strict,D04 D02,"[Undergraduates who want UNH to share or discuss education records with a parent, guardian or another third party must refresh their FERPA contact details every year. After signing into myCharger, open the One Stop Student Financial and Student Services page and follow the link under FERPA Contact Updates.]",2.668,stop
+Qwen2.5,Q10,Basic,D04 D02,"Undergraduates can refresh their FERPA contact details by signing into myCharger, opening the One Stop Student Financial and Student Services page, and following the link under FERPA Contact Updates.",1.508,stop
+Qwen2.5,Q11,Basic,D05 D03,UNH automatically processes a Title IV credit refund within 14 days after posting.,2.555,stop
+Qwen2.5,Q11,Strict,D05 D03,[1D05] Within 14 days after posting.,0.925,stop
+Qwen2.5,Q12,Strict,D05 D04,[Refunds],1.371,stop
+Qwen2.5,Q12,Basic,D05 D04,You can submit the refund request form under Refunds in ePay.,0.633,stop
+Qwen2.5,Q13,Basic,D05 D04,Direct deposit enrollment for refunds is available in ePay under Refunds.,0.508,stop
+Qwen2.5,Q13,Strict,D05 D04,[Refunds],0.446,stop
+Qwen2.5,Q14,Strict,D06 D03,[Registrar] is located in Bergami Hall. Regular weekday hours are Monday through Friday from 8:30 a.m. to 4:30 p.m. [D06],2.843,stop
+Qwen2.5,Q14,Basic,D06 D03,The Registrar's office is located in Bergami Hall. Regular weekday hours are Monday through Friday from 8:30 a.m. to 4:30 p.m.,1.127,stop
+Qwen2.5,Q15,Basic,D06 D03,You can contact the Registrar by phone at 203-932-7309 or by email at Registrar@newhaven.edu.,1.088,stop
+Qwen2.5,Q15,Strict,D06 D03,[203-932-7309] [Registrar@newhaven.edu],1.295,stop
+Qwen2.5,Q16,Strict,D01 D02,Insufficient information.,3.323,stop
+Qwen2.5,Q16,Basic,D01 D02,"On September 2, 2026, the full-semester deadlines that have passed are:
+
+- Open add/drop
+- Pass/fail election
+- Course withdrawal cutoff
+- Reading days
+- Exams",1.355,stop
+Qwen2.5,Q17,Basic,D01 D05,"You can still withdraw by the regular full-semester deadline on October 30, 2026, but you cannot request an incomplete grade.",2.823,stop
+Qwen2.5,Q17,Strict,D01 D05,Insufficient information.,0.56,stop
+Qwen2.5,Q18,Strict,D01 D02,Insufficient information.,2.042,stop
+Qwen2.5,Q18,Basic,D01 D02,"Yes, December 10–16 is the Fall 2026 full-semester exam day. You can still request an incomplete grade up until December 9.",1.223,stop
+Qwen2.5,Q19,Basic,D02 D05,"Yes, registering in process does not guarantee admission. A degree admission decision waits until all materials arrive.",3.764,stop
+Qwen2.5,Q19,Strict,D02 D05,Insufficient information. [D05],0.715,stop
+Qwen2.5,Q20,Strict,D02 D05,Insufficient information. [D02],0.982,stop
+Qwen2.5,Q20,Basic,D02 D05,"Yes, you can qualify for in-process registration if you pay the application fee and provide a completed application form and undergraduate transcript copy by registration.",1.079,stop
+Qwen2.5,Q21,Basic,D03 D02,"The link for ordering a paper transcript is on the Verto Education ordering page. The costs split applies, with UNH paying processing charges for electronic orders and students covering shipping and handling for paper copies.",3.732,stop
+Qwen2.5,Q21,Strict,D03 D02,[Verto Education] [Insufficient information.],0.753,stop
+Qwen2.5,Q22,Strict,D04 D03,[Insufficient information],2.493,stop
+Qwen2.5,Q22,Basic,D04 D03,"No, you must refresh your FERPA contact details every year. Your aunt would need to be updated as well.",0.949,stop
+Qwen2.5,Q23,Basic,D05 D03,"No, UNH wires the surplus back to its original source if the student does not return the credit card refund.",3.401,stop
+Qwen2.5,Q23,Strict,D05 D03,[Refund Policy],0.622,stop
+Qwen2.5,Q24,Strict,D05 D03,"[Refund Policy] If the student does not return, UNH wires the surplus back to its original source.",1.346,stop
+Qwen2.5,Q24,Basic,D05 D03,"If you continue studying at UNH, the surplus wire payments remain for future bills. If you do not return, UNH wires the surplus back to its original source.",1.349,stop
+Qwen2.5,Q25,Basic,D06 D01,The degree audit is handled by the Registrar's office. It is still open on a regular Tuesday at 5 p.m.,3.436,stop
+Qwen2.5,Q25,Strict,D06 D01,[Registrar@newhaven.edu],0.623,stop
+Qwen2.5,Q26,Strict,D01 D05,[Insufficient information.],3.326,stop
+Qwen2.5,Q26,Basic,D01 D05,The Fall 2026 accelerated Fall II withdrawal deadline is October 30.,0.819,stop
+Qwen2.5,Q27,Basic,D03 D02,The cost for paper copies of transcripts is covered by the student.,3.153,stop
+Qwen2.5,Q27,Strict,D03 D02,Insufficient information.,0.577,stop
+Qwen2.5,Q28,Strict,D02 D03,Insufficient information.,2.565,stop
+Qwen2.5,Q28,Basic,D02 D03,"UNH requires an undergraduate degree and a completed application form, application fee, and undergraduate transcript copy by registration for in-process graduate registration.",1.079,stop
+Qwen2.5,Q29,Basic,D04 D05,Every year.,2.2,stop
+Qwen2.5,Q29,Strict,D04 D05,"[Undergraduates who want UNH to share or discuss education records with a parent, guardian or another third party must refresh their FERPA contact details every year.]",1.586,stop
+Qwen2.5,Q30,Strict,D05 D01,[Refund Policy] Insufficient information.,3.018,stop
+Qwen2.5,Q30,Basic,D05 D01,The daily cutoff time for submitting a refund request in ePay is October 30.,0.818,stop
+SmolLM2,Q01,Basic,D01 D02,Fall 2026 full-semester classes start August 24.,4.174,stop
+SmolLM2,Q01,Strict,D01 D02,Insufficient information.,0.614,stop
+SmolLM2,Q02,Strict,D01 D05,The Fall 2026 full-semester course withdrawal deadline is [D03].,3.126,stop
+SmolLM2,Q02,Basic,D01 D05,The Fall 2026 full-semester course withdrawal deadline is October 30.,0.969,stop
+SmolLM2,Q03,Basic,D01 D02,The Fall 2026 full-semester exam period is from October 16 to December 9.,2.62,stop
+SmolLM2,Q03,Strict,D01 D02,The Fall 2026 full-semester exam period is from October 16 to December 9.,1.487,stop
+SmolLM2,Q04,Strict,D04 D03,"Current students can check grades and graduation information through the following sources:
+
+[D03]
+
+Ordering and Verto Education
+
+Insufficient information.",4.077,stop
+SmolLM2,Q04,Basic,D04 D03,"Current students can check grades and graduation information through the following channels:
+
+- The Registrar's Office: Students can access their grades and graduation information through the One Stop Student Financial and Student Services page on the University of New Haven's website.
+
+- MyCharger: Current students can log into MyCharger to view their grades,",2.981,length
+SmolLM2,Q05,Basic,D02 D06,"A graduate applicant must already hold an undergraduate degree and provide a completed application form, application fee, and undergraduate transcript copy by the time of registration.",3.526,stop
+SmolLM2,Q05,Strict,D02 D06,Insufficient information.,0.603,stop
+SmolLM2,Q06,Strict,D02 D06,The Office of the University Registrar can help with graduate in-process registration. The office is in Bergami Hall and can be reached at 203-932-7309 or Registrar@newhaven.edu.,2.781,stop
+SmolLM2,Q06,Basic,D02 D06,The Office of the University Registrar can help with graduate in-process registration.,0.911,stop
+SmolLM2,Q07,Basic,D03 D06,"To order an official transcript, follow these steps:
+
+1. Visit the Registrar's Transcript Requests page.
+2. Click on the ""Order Transcript"" button.
+3. Fill out the online form with your personal information and the details of the transcript you want to order.
+4. Pay the processing fee using a credit card",4.964,length
+SmolLM2,Q07,Strict,D03 D06,"To order an official transcript, visit the Registrar's Transcript Requests page [D03] and follow the online ordering process.",1.673,stop
+SmolLM2,Q08,Strict,D03 D02,Insufficient information.,1.87,stop
+SmolLM2,Q08,Basic,D03 D02,The electronic transcript processing fee is paid by the student.,0.615,stop
+SmolLM2,Q09,Basic,D04 D02,"Undergraduates must renew their FERPA contact details annually to share education records with a parent, guardian, or another third party.",3.235,stop
+SmolLM2,Q09,Strict,D04 D02,Insufficient information.,0.679,stop
+SmolLM2,Q10,Strict,D04 D02,Undergraduates can update their FERPA contact details in myCharger by following the link under FERPA Contact Updates [D04].,1.794,stop
+SmolLM2,Q10,Basic,D04 D02,"Undergraduates can update their FERPA contact details in myCharger by following these steps:
+
+1. Open myCharger and navigate to the One Stop Student Financial and Student Services page.
+2. Click on the FERPA Contact Updates link.
+3. Sign in to your account.
+4. Follow the prompts to update your",3.079,length
+SmolLM2,Q11,Basic,D05 D03,UNH automatically processes a Title IV credit refund within 14 days after posting.,3.189,stop
+SmolLM2,Q11,Strict,D05 D03,UNH automatically processes a Title IV credit refund within 14 days after posting. [D03],1.235,stop
+SmolLM2,Q12,Strict,D05 D04,Insufficient information.,1.688,stop
+SmolLM2,Q12,Basic,D05 D04,"To request a refund for a non-Title IV account credit, students can submit the refund request form under Refunds in ePay.",1.083,stop
+SmolLM2,Q13,Basic,D05 D04,"Students can enroll in direct deposit for refunds by following these steps:
+
+1. Open the One Stop Student Financial page.
+2. Click on the FERPA Contact Updates link.
+3. Sign into myCharger.
+4. Follow the link under FERPA Contact Updates.
+5. Click on the Refunds link.",3.173,length
+SmolLM2,Q13,Strict,D05 D04,Insufficient information.,0.601,stop
+SmolLM2,Q14,Strict,D06 D03,"The Registrar is located in Bergami Hall.
+
+[D03]",3.339,stop
+SmolLM2,Q14,Basic,D06 D03,"The Registrar is located in Bergami Hall.
+
+The Registrar's regular hours are Monday through Friday from 8:30 a.m. to 4:30 p.m.",1.705,stop
+SmolLM2,Q15,Basic,D06 D03,"To contact the Registrar by phone, call 203-932-7309.
+
+To contact the Registrar by email, send an email to Registrar@newhaven.edu.",2.133,stop
+SmolLM2,Q15,Strict,D06 D03,"To contact the Registrar by phone, you can call 203-932-7309.
+
+To contact the Registrar by email, you can send an email to Registrar@newhaven.edu.",2.615,stop
+SmolLM2,Q16,Strict,D01 D02,Insufficient information.,4.044,stop
+SmolLM2,Q16,Basic,D01 D02,"The full-semester Fall 2026 deadlines have passed:
+
+- Open add/drop: August 31
+- Pass/fail election: August 31
+- Midterm grades: October 16
+- Fall break: October 19–20
+- Course withdrawal cutoff: October 30
+-",2.793,length
+SmolLM2,Q17,Basic,D01 D05,"No, the deadline for withdrawing by the regular full-semester deadline has passed.",3.008,stop
+SmolLM2,Q17,Strict,D01 D05,Insufficient information.,0.69,stop
+SmolLM2,Q18,Strict,D01 D02,Insufficient information.,2.5,stop
+SmolLM2,Q18,Basic,D01 D02,"Yes, December 9 is a Fall 2026 full-semester exam day.",1.021,stop
+SmolLM2,Q19,Basic,D02 D05,"Registration in process does not guarantee graduate admission. Graduate admissions decisions wait until all materials arrive, including the completed application form, application fee, and undergraduate transcript copy.",4.7,stop
+SmolLM2,Q19,Strict,D02 D05,Insufficient information.,0.651,stop
+SmolLM2,Q20,Strict,D02 D05,Insufficient information.,0.919,stop
+SmolLM2,Q20,Basic,D02 D05,"No, you cannot qualify for in-process registration just by paying the fee. The graduate application must be received by the deadline, and you must already hold an undergraduate degree.",1.318,stop
+SmolLM2,Q21,Basic,D03 D02,"To order a paper transcript through Verto Education, students can use the Verto Education Transcript Request link on the Verto Education page. The cost for a paper transcript is $10.00.",4.458,stop
+SmolLM2,Q21,Strict,D03 D02,"To order a paper transcript through Verto Education, you can use the link provided on the Verto Education page. The cost for a paper transcript is $10.00.",2.023,stop
+SmolLM2,Q22,Strict,D04 D03,Insufficient information.,3.035,stop
+SmolLM2,Q22,Basic,D04 D03,"No, you cannot skip the FERPA contact update if you still want UNH to discuss your records with your aunt.",1.174,stop
+SmolLM2,Q23,Basic,D05 D03,"No, you cannot choose a mailed check for your refund.",3.38,stop
+SmolLM2,Q23,Strict,D05 D03,Insufficient information.,0.6,stop
+SmolLM2,Q24,Strict,D05 D03,Insufficient information.,0.933,stop
+SmolLM2,Q24,Basic,D05 D03,"If you continue studying at UNH, the excess wired funds will be returned to the original source. If you do not return, the surplus will be wired back to its original source.",1.44,stop
+SmolLM2,Q25,Basic,D06 D01,The Office of the University Registrar handles degree audits.,3.333,stop
+SmolLM2,Q25,Strict,D06 D01,Insufficient information.,0.64,stop
+SmolLM2,Q26,Strict,D01 D05,The Fall 2026 accelerated Fall II withdrawal deadline is [D03].,4.309,stop
+SmolLM2,Q26,Basic,D01 D05,The Fall 2026 accelerated Fall II withdrawal deadline is December 9.,0.77,stop
+SmolLM2,Q27,Basic,D03 D02,The exact dollar charge for overnight shipping of a paper transcript to Connecticut is $10.00.,3.967,stop
+SmolLM2,Q27,Strict,D03 D02,The exact dollar charge for overnight shipping of a paper transcript to Connecticut is [D03].,1.193,stop
+SmolLM2,Q28,Strict,D02 D03,Insufficient information.,3.536,stop
+SmolLM2,Q28,Basic,D02 D03,"According to the passage, UNH requires a minimum GPA of 2.0 for in-process graduate registration.",1.036,stop
+SmolLM2,Q29,Basic,D04 D05,"Undergraduates must refresh their FERPA contact details every year. After signing into myCharger, open the One Stop Student Financial and Student Services page and follow the link under FERPA Contact Updates.",4.646,stop
+SmolLM2,Q29,Strict,D04 D05,Insufficient information.,0.694,stop
+SmolLM2,Q30,Strict,D05 D01,Insufficient information.,4.419,stop
+SmolLM2,Q30,Basic,D05 D01,The daily cutoff time for submitting a refund request in ePay is 11:59 PM.,0.858,stop

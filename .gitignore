@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+weights/
+*.gguf
+.ipynb_checkpoints/
+.compat032/
